@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+       <div class="header-container container">
+        <div class="header-wrapper">
+            <div class="logo-btn">
+                <img class="header-logo" src="./main_logo.svg.png" alt="">
+            <div class="header-btn">
+                <img class="btn-icon" src="./location.svg.png" alt="">
+                <button class="header-button">Укажите свой адрес</button>
+            </div>
+            </div>
+            <nav>
+                <ul class="header-list">
+                    <li class="header-link">О нас</li>
+                    <li class="header-link">Меню</li>
+                    <li class="header-link">Акции</li>
+                    <li class="header-link">Филиалы</li>
+                    <li class="header-link">Контакты</li>
+                </ul>
+                
+            </nav>
+            <img class="header-burger" src="./menu.svg.png" alt="">
+           </div>
+       </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <section class="section-img">
+                <img class="main-img" src="./Container.png" alt="">
+            </section>
+            <section class="section-cards">
+                <h1 class="main-header">Сеты</h1>
+                <div class="maincard-wrapper">
+                    <div class="main-card">
+                        <img class="card-img" src="./1b28109602ae12470f144fb9735452dc62314009.png" alt="">
+                        <h3 class="card-text">Qiyqiriq сет</h3>
+                        <p class="card-minitext ccard">45 000 сум</p>
+                        <button onclick="Qiyqiriq()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./2060d0648e64c0ceb906c66d5be4fe74f3ef0cc0.png" alt="">
+                        <h3 class="card-text">Снек сет</h3>
+                        <p class="card-minitext">79 000 сум</p>
+                        <button onclick="Снек()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./3411f40bb7d1d372002f0e05aee363c13766d3f7.png" alt="">
+                        <h3 class="card-text">Классик сет</h3>
+                        <p class="card-minitext">34 000 сум</p>
+                        <button onclick="Классик()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./72e36929d17141aee60282e5e5b780547f2ced52.png" alt="">
+                        <h3 class="card-text">Лонгер рингс сет</h3>
+                        <p class="card-minitext">45 000 сум</p>
+                        <button onclick="Лонгер_рингс()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./2128ea1034f74a406e5303e5f1c50a8c6b0a452b.png" alt="">
+                        <h3 class="card-text">Биг сет</h3>
+                        <p class="card-minitext">62 000 сум</p>
+                        <button onclick="Биг()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./b119adc81577d0e59f0d8c94d95fcb7663121f3d.png" alt="">
+                        <h3 class="card-text">Лестер сет</h3>
+                        <p class="card-minitext">53 000 сум</p>
+                        <button onclick="Лестер()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./d9c2171717bb3379b18b9906f3dfe3e19a96677c.png" alt="">
+                        <h3 class="card-text">Скул сет</h3>
+                        <p class="card-minitext">36 000 сум</p>
+                        <button onclick="Скул()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./4a59b6282122f32d50ab857aa3267a0507f5d457.png" alt="">
+                        <h3 class="card-text">Комбо сет Большой</h3>
+                        <p class="card-minitext">20 000 сум</p>
+                        <button onclick="Комбо()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./bf0851c0b2370790975b71f03e547c3e2030a7c7.png" alt="">
+                        <h3 class="card-text">Do’stlar 1х</h3>
+                        <p class="card-minitext">43 000 сум</p>
+                        <button onclick="Dostlar()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./c8dd84f2c85c932525c6a1c01638c1698241a204.png" alt="">
+                        <h3 class="card-text">Do’stlar 2х</h3>
+                        <p class="card-minitext">79 000 сум</p>
+                        <button onclick="Dostlar2()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./82e29ae42f3940ab3cf063c45868b7dd37e4033f.png" alt="">
+                        <h3 class="card-text">Do’stlar 4х</h3>
+                        <p class="card-minitext">149 000 сум</p>
+                        <button onclick="Dostlar4()" class="card-btn">+</button>
+                    </div>
+
+                    <div class="main-card">
+                        <img class="card-img" src="./a0686954eac439b960398757cdb9389eb1ac3455.png" alt="">
+                        <h3 class="card-text">Острый Do’stlar 1х</h3>
+                        <p class="card-minitext">43 000 сум</p>
+                        <button onclick="Острый()" class="card-btn">+</button>
+                    </div> 
+                </div>
+    
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                <p class="footer-text">2024 Все права защищены</p>
+                <img class="footer-logo" src="./main_logo.svg.png" alt="">
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
